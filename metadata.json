@@ -1,0 +1,8 @@
+
+{
+  "name": "GlowWhite Dental Clinic",
+  "description": "A modern, professional website for GlowWhite Dental Clinic in North Legon, Accra, featuring appointment booking, service listings, and a comprehensive price guide.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
